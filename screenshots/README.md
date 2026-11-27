@@ -1,5 +1,4 @@
-# Add screenshots here after running the lab
-# Name your screenshots like:
+
 # 01-baseline-failure.png
 # 02-forward-ping-success.png
 # 03-reverse-ping-success.png
