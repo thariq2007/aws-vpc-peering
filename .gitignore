@@ -1,0 +1,13 @@
+*.pem
+*.ppk
+.env
+.env.*
+.aws/
+*.log
+.DS_Store
+Thumbs.db
+.terraform/
+*.tfstate
+*.tfstate.*
+*.pem
+*.zip
